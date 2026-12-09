@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaiser | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Jaiser<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>  
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME / IMAGE CAROUSEL -->
+    <section class="image-carrousel" id="home">
+
+        <div class="image-carrousel-slides">
+
+            <div class="image-carrousel-slide active"
+                style="background-image: url('https://i.pinimg.com/1200x/0d/13/46/0d1346fe637831714d4a0a704c4c48a8.jpg')">
+            </div>
+
+            <div class="image-carrousel-slide"
+                style="background-image: url('https://i.pinimg.com/736x/94/c8/86/94c8867da0bf736bdbdc0fcf1a6d4ec0.jpg')">
+            </div>
+
+            <div class="image-carrousel-slide"
+                style="background-image: url('https://i.pinimg.com/1200x/07/92/1e/07921e81f06d1d74b13e5c466670497b.jpg')">
+            </div>
+
+        </div>
+
+        <div class="image-carrousel-overlay"></div>
+
+        <div class="image-carrousel-content">
+            <h3>Hello, I'm</h3>
+            <h1>Jayson Sereno</h1>
+            <h2>Cybersecurity Analyst</h2>
+
+            <div class="image-carrousel-buttons">
+                
+                <a href="#projects" class="btn">My Projects</a>
+                <a href="#contact" class="btn outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="image-carrousel-image">
+            <img src="https://i.pinimg.com/1200x/ec/0c/ed/ec0cedf887c4bd17638e0115469c2b6b.jpg">
+        </div>
+
+        <button class="image-carrousel-prev" id="previousImage"
+            aria-label="Previous slide">&#10094;</button>
+
+        <button class="image-carrousel-next" id="nextImage"
+            aria-label="Next slide">&#10095;</button>
+
+        <div class="image-carrousel-dots">
+            <button class="image-carrousel-dot active"
+                data-slide="0" aria-label="Slide 1"></button>
+
+            <button class="image-carrousel-dot"
+                data-slide="1" aria-label="Slide 2"></button>
+
+            <button class="image-carrousel-dot"
+                data-slide="2" aria-label="Slide 3"></button>
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about" id="about">
+
+        <div class="about-content">
+
+            <img src="9f499236-1d97-4f76-a484-fd03bd7834b1.jpg">
+
+            <div class="about-text">
+                <h3>I'm Jayson Sereno</h3>
+
+                <p>Welcome to my personal portfolio! 
+                    I am passionate about cybersecurity, 
+                    technology, and digital protection. 
+                    I am dedicated to learning how to identify 
+                    security threats, protect computer systems, 
+                    and help create a safer digital world.
+                </p>
+
+                <p>
+                    I am an aspiring Cybersecurity Analyst passionate about technology, 
+                    network security, and protecting digital information.
+                </p>
+
+                <p>
+                    I enjoy learning about cybersecurity, identifying potential security threats, 
+                    and understanding how to protect systems and networks from cyberattacks.
+                </p>
+
+                <p>
+                    My goal is to strengthen my cybersecurity skills, 
+                    develop problem-solving abilities, and contribute to creating a 
+                    safer and more secure digital environment.
+                </p>
+
+                <a href="#contact" class="btn">Get In Touch</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section skills" id="skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <p class="description">
+            Technologies and skills I am learning and developing.
+        </p>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <span>📳</span>
+                <h3>Programming</h3>
+                <p>Python</p>
+            </div>
+
+            <div class="skill-card">
+                <span>🖌️</span>
+                <h3>Cloud Security</h3>
+                <p>AWS, Azure</p>
+            </div>
+
+            <div class="skill-card">
+                <span>💻</span>
+                <h3>Networking</h3>
+                <p>TCP,DNS</p>
+            </div>
+
+            <div class="skill-card">
+                <span>📱</span>
+                <h3>Ethical Hacking</h3>
+                <p>Methods and Techniques</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section projects" id="projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <p class="description">
+            Explore my sample creative projects and designs.
+        </p>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <img src="https://i.pinimg.com/736x/f5/e8/72/f5e87230f73c9811d9f9a69feb392b5a.jpg"
+                    alt="Portfolio website design">
+
+                <div class="project-info">
+                    <h3>Network Security Monitoring</h3>
+                    <p>
+                        Monitoring threats and SIEM for real-time security detection and response.
+                    </p>
+                    <span>Wireshark • Nmap • Splunk</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="https://i.pinimg.com/1200x/82/8f/30/828f30f0e8a91bee5db644635869d2c9.jpg"
+                    alt="Website development workspace">
+
+                <div class="project-info">
+                    <h3>Vulnerability Assessment</h3>
+                    <p>
+                        Finding and fixing system vulnerabilities through scans and remediation.
+                    </p>
+                    <span> Nessus • OpenVAS</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="https://i.pinimg.com/736x/2e/b6/f5/2eb6f5411b093a0c1294738e0e34b706.jpg"
+                    alt="Team technology project">
+
+                <div class="project-info">
+                    <h3>Phishing Awareness System</h3>
+                    <p>
+                        Detecting phishing attacks and building security awareness training.
+                    </p>
+                    <span>Cybersecurity • Incident Response</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>Jaiser<span>.</span></h3>
+
+        <p>
+            © 2026 Jayson Sereno.
+            All Rights Reserved.
+        </p>
+
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
